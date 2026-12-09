@@ -1,4 +1,15 @@
 [
+{
+    "title": "NS2 Pokopia",
+    "description": "选择线路后下载并自动解压",
+    "url": "https://drive.usercontent.google.com/download?id=194cG3VGH5Hem2i9p1XMYAZiWl0sYOBRg&export=download&confirm=t",
+    "fileName": "StreetFighter4CN.zip",
+    "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/Pokemon Pokopia.png",
+    "mirrorUrl": "",
+    "destinationPath": "sdmc:/",
+    "extract": true,
+    "category": "tools"
+  },
   {
     "title": "金手指",
     "description": "选择线路后下载并自动解压",
