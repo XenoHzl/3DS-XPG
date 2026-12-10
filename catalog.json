@@ -10,7 +10,7 @@
     "line4Url": "https://gofile.io/d/f3kEYC2p",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    "category": "switch2"
   },
   {
     "title": "金手指",
@@ -21,7 +21,7 @@
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=1N2OSmiUrDriDOQBmNiG-pnvplUbJY2_1&export=download&confirm=t",
     "destinationPath": "sdmc:/gbastation/3ds/",
     "extract": true,
-    "category": "tools"
+    "category": "3ds"
   },
   {
     "title": "PS 数码宝贝世界 完整版",
@@ -32,7 +32,7 @@
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=1m3ohbt6lBsv00c3Vm04zu7WaGueyoGa-&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    "category": "PS1"
   },
   {
     "title": "PS 数码卡片竞技场2 完整版",
@@ -43,7 +43,7 @@
     "mirrorUrl": "",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    "category": "PS1"
   },
   {
     "title": "PS 修复中文字",
@@ -65,7 +65,7 @@
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=128ons9GTJ79SpBOIoRcoS-1Z1iRaXAlH&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    "category": "PS2"
   },
   {
     "title": "Ultra Street Fighter IV 简中汉化补丁",
@@ -76,7 +76,7 @@
     "mirrorUrl": "",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    ""category": "translation_patch"
   },
   {
     "title": "合金装备4简中汉化补丁",
@@ -87,7 +87,7 @@
     "mirrorUrl": "",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "tools"
+    "category": "translation_patch"
   },
   {
     "title": "Pokemon Gen1ReComp",
@@ -100,7 +100,7 @@
     "extract": true,
     "category": "tools"
   },
-   {
+  {
     "title": "GBA Station",
     "description": "选择线路后下载并自动解压",
     "url": "https://drive.usercontent.google.com/download?id=1MRS38PYD4PO_XdwpvCglMfSA-Eh_1zRt&export=download&confirm=t",
@@ -496,4 +496,17 @@
     "extract": true,
     "category": "psvita"
   },
+  {
+    "title": "PS1 游戏名称（填写示例）",
+    "description": "CHD 版，下载后直接保存",
+    "url": "",
+    "fileName": "example.chd",
+    "coverPath": "",
+    "mirrorUrl": "",
+    "line3Url": "",
+    "line4Url": "",
+    "destinationPath": "sdmc:/roms/ps1/",
+    "extract": false,
+    "category": "ps1"
+  }
 ]
