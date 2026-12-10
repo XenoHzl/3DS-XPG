@@ -1,11 +1,13 @@
 [
-{
+  {
     "title": "NS2 Pokopia",
     "description": "选择线路后下载并自动解压",
     "url": "https://drive.usercontent.google.com/download?id=194cG3VGH5Hem2i9p1XMYAZiWl0sYOBRg&export=download&confirm=t",
     "fileName": "Pokepia.zip",
     "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/Pokemon Pokopia.png",
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=1uc7iZCnks4Pi3OkIikHOuBAoR0XXSI1C&export=download&confirm=t",
+    "line3Url": "https://drive.usercontent.google.com/download?id=1lKGwEi6V62CrIdrNy65tcPp9fiuUwG5F&export=download&confirm=t",
+    "line4Url": "https://gofile.io/d/f3kEYC2p",
     "destinationPath": "sdmc:/",
     "extract": true,
     "category": "tools"
