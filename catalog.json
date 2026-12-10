@@ -7,7 +7,7 @@
     "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/Pokemon Pokopia.png",
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=1uc7iZCnks4Pi3OkIikHOuBAoR0XXSI1C&export=download&confirm=t",
     "line3Url": "https://drive.usercontent.google.com/download?id=1lKGwEi6V62CrIdrNy65tcPp9fiuUwG5F&export=download&confirm=t",
-    "line4Url": "https://gofile.io/d/f3kEYC2p",
+    "line4Url": "https://drive.usercontent.google.com/download?id=1i2xIDTx765M7Isd3QhK8RndgpH-TR3yu&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
     "category": "switch2"
@@ -32,7 +32,7 @@
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=1m3ohbt6lBsv00c3Vm04zu7WaGueyoGa-&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "PS1"
+    "category": "ps1"
   },
   {
     "title": "PS 数码卡片竞技场2 完整版",
@@ -43,7 +43,7 @@
     "mirrorUrl": "",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "PS1"
+    "category": "ps1"
   },
   {
     "title": "PS 修复中文字",
@@ -65,7 +65,7 @@
     "mirrorUrl": "https://drive.usercontent.google.com/download?id=128ons9GTJ79SpBOIoRcoS-1Z1iRaXAlH&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
-    "category": "PS2"
+    "category": "ps2"
   },
   {
     "title": "Ultra Street Fighter IV 简中汉化补丁",
@@ -76,7 +76,7 @@
     "mirrorUrl": "",
     "destinationPath": "sdmc:/",
     "extract": true,
-    ""category": "translation_patch"
+    "category": "translation_patch"
   },
   {
     "title": "合金装备4简中汉化补丁",
