@@ -90,6 +90,17 @@
     "category": "translation_patch"
   },
   {
+    "title": "XPG Tools 修复",
+    "description": "选择线路后下载并自动解压",
+    "url": "https://drive.usercontent.google.com/download?id=1jaq6H1ECeTWk7G1H8TlrrOj_BOf51p8C&export=download&confirm=t",
+    "fileName": "xpg tools.zip",
+    "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/xpg tools.png",
+    "mirrorUrl": "",
+    "destinationPath": "sdmc:/",
+    "extract": true,
+    "category": "tools"
+  },
+  {
     "title": "Pokemon Gen1ReComp",
     "description": "选择线路后下载并自动解压",
     "url": "https://drive.usercontent.google.com/download?id=1E5lZx7N68g7QnDgeIeckapykaJ7JgHwM&export=download&confirm=t",
