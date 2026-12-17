@@ -537,19 +537,16 @@
     "line4Url": ""
   },
   {
-    "title": "Mario Kart World ",
-    "category": "switch2",
+    "title": "Mario Kart World",
     "description": "准备22GB空间才下载",
-    "fileName": "Mario Kart World.zip",
     "url": "https://store-eu-par-25.gofile.io/download/direct/06f02821-27f8-466d-b17e-2d3671d9fd8f/Mario%20Kart%20World.zip",
-    "forwarderUrl": "",
-    "forwarderSha256": "",
-    "launchPath": "",
-    "extract": true,
-    "destinationPath": "sdmc:/",
+    "fileName": "Mario Kart World.zip",
     "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/Mario Kart World.jpg",
     "mirrorUrl": "",
     "line3Url": "",
-    "line4Url": ""
-  },
+    "line4Url": "",
+    "destinationPath": "sdmc:/",
+    "extract": true,
+    "category": "switch2"
+  }
 ]
