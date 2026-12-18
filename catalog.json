@@ -547,4 +547,17 @@
 "extract": true,    
 "category": "switch2"  
 },
+{
+    "title": "Switch 2 Tools",
+    "description": "更新运行版本",
+    "url": "https://store-eu-par-8.gofile.io/download/direct/293b0c89-d348-4bd2-95c7-f8dfc00c402e/O2%20Tools.zip",
+    "fileName": "O2 Tools.zip",
+    "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/Switch2.png",
+    "mirrorUrl": "",
+    "line3Url": "",
+    "line4Url": "",
+    "destinationPath": "sdmc:/",
+    "extract": true,
+    "category": "switch2"
+  },
 ]
