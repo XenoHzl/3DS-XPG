@@ -48,12 +48,12 @@
   {
     "title": "GameShop 第二代",
     "description": "NS2 游戏可在GameShop下载",
-    "url": "https://drive.usercontent.google.com/download?id=1WN91OXGRFFBMUvp9KtcU1wtiaKdb3bNt&export=download&confirm=t",
+    "url": "https://drive.usercontent.google.com/download?id=1zfLWOD7CSSAFyp-tNPxXaYIqDjVFjy5q&export=download&confirm=t",
     "fileName": "PlayStation.zip",
     "coverPath": "sdmc:/switch/3DS_Eshop_XPG/images/tools/GameShop2.png",
-    "mirrorUrl": "https://drive.usercontent.google.com/download?id=1prdhc23kepQZ6UwhXkYAS76Fov9A7Ifg&export=download&confirm=t",
-    "line3Url": "https://drive.usercontent.google.com/download?id=1_-PE40X6NL6vLdHbh0ai1wrQZJAag2RE&export=download&confirm=t",
-    "line4Url": "https://drive.usercontent.google.com/download?id=1TemJQt38no-uRU4RDmRlvm7q-_M4-756&export=download&confirm=t",
+    "mirrorUrl": "https://drive.usercontent.google.com/download?id=1M4C2gQGlUD5JxjbQLcl4zlPKuhncuwzH&export=download&confirm=t",
+    "line3Url": "https://drive.usercontent.google.com/download?id=1WQeiTLEFRj_gzFwYeZZf0G890cXBts2O&export=download&confirm=t",
+    "line4Url": "https://drive.usercontent.google.com/download?id=1izaJDvm_EEGOK08ZCOsS4Sqc9pMOKyUz&export=download&confirm=t",
     "destinationPath": "sdmc:/",
     "extract": true,
     "category": "tools"
